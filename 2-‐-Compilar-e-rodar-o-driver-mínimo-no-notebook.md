@@ -20,6 +20,6 @@ lsusb
 ## Principais Contribuições:
 
 1. Auxiliou na documentação; 
-2. Percebeu a falta do "0x" na frente dos IDs para solucionar a falha na compilação do driver;  - Eduardo Albuquerque [1] e  - Erlon Bie [3]
-3. Encontrou o comando para localizar os IDs;  - Erlon Bie [3]
-4. Conseguiu testar o driver, removendo o driver padrão; - João Rocha [2]
+2. Percebeu a falta do "0x" na frente dos IDs para solucionar a falha na compilação do driver; [1] e [3]
+3. Encontrou o comando para localizar os IDs; [3]
+4. Conseguiu testar o driver, removendo o driver padrão; [2]
